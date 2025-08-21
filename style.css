@@ -1,0 +1,69 @@
+.division1{
+    display: flex;
+    gap: 2rem;
+    padding: 2rem;
+    background-color: #fff;
+    border-radius: 12px;
+    font-size: 1.2rem;
+    margin: 2rem auto;
+    height: 300px;
+    
+}
+.division2{
+    display: flex;
+     gap: 2rem;
+    padding: 2rem;
+    background-color: #fff;
+    border-radius: 12px;
+    font-size: 1.2rem;
+    margin: 2rem auto;
+    
+}
+img{
+   width:500px ; 
+    height: 500px;
+    align-content: right;
+    
+    
+}
+#future{
+    background-color: #4f8cff;
+    color: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    margin: 2rem auto;
+    max-width: 900px;
+    box-shadow: 0 2px 8px rgba(79,140,255,0.12);
+    font-size: 1.2rem;
+}
+#about{
+    background-color: blanchedalmond;
+    color: black;
+    font-family: cursive;
+    font-size: 1.2rem;
+    
+}
+#hobbies{
+    background-color: teal;
+    color:black;
+    font-family: cursive;
+    font-size: 1.2rem;
+    
+}
+#projects{
+    background-color:indigo;
+    color:black;
+    font-family: cursive;
+    font-size: 1.2rem;
+}
+introduction{
+    background-color: black;
+    color: whitesmoke;
+
+}
+#introduction2{
+    
+    font-family: cursive;
+    font-size: 1.2rem;
+}
+    
